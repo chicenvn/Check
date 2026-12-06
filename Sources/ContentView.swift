@@ -15,9 +15,6 @@ struct ContentView: View{
   let darkSquare = Color(red: 118/255, green: 150/255, blue: 86/255)
   let whitePieces = "♙♖♘♗♕♔"
   let blackPieces = "♟♜♞♝♛♚"
-  let piece = board[row][col]
-  let isWhite = whitePieces.contains(piece) && !piece.isEmpty
-  let isBlack = blackPieces.contains(piece) && !piece.isEmpty
   var body: some View{
   VStack(spacing:0){ 
     ForEach(0..<8,id:\.self){row in
