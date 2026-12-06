@@ -30,7 +30,7 @@ jobs:
             CODE_SIGNING_ALLOWED=NO
           mkdir -p Payload
           cp -r build/Build/Products/Release-iphoneos/CustomChess.app Payload/
-          zip -r CustomChess.ipa Payload
+          zip -r Check.ipa Payload
 
       - name: Upload IPA Artifact
         uses: actions/upload-artifact@v4
