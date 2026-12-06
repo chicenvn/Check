@@ -1,4 +1,4 @@
-name: CustomChess
+name: Check!
 options:
   bundleIdPrefix: com.yourname
 targets:
