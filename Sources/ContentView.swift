@@ -54,7 +54,7 @@ struct ContentView: View{
           selected = nil
           isWhiteTurn.toggle()
         }
-      else if ismyPiece {
+      } else if ismyPiece {
         selected = (row,col)
       }
     }
