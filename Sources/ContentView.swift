@@ -1,5 +1,6 @@
 import SwiftUI
 
+struct ContentView: View{
 var body: some View{
 VStack(spacing:0){ 
   ForEach(1...8,id:\.self){row in
@@ -8,5 +9,6 @@ VStack(spacing:0){
                                                        Rectangle().fill((row+col)%2==0 ? .white : .green).aspectRatio(1,contentMode:.fit)}
                            }
                           }
+}
 }
 }
