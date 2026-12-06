@@ -1,0 +1,12 @@
+name: Check!
+options:
+  bundleIdPrefix: com.yourname
+targets:
+  CustomChess:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources: [Sources]
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
