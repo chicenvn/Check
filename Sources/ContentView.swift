@@ -48,7 +48,7 @@ struct ContentView: View{
           selected = nil
         } else if ismyPiece {
           selected = (row,col)
-        else
+        } else
           board[row][col] = board[from.row][from.col]
           board[from.row][from.col] = ""
           selected = nil
