@@ -10,8 +10,14 @@ struct ContentView: View{
   Array(repeating: "", count: 8),
   Array(repeating: "♙", count: 8),
   ["♖", "♘", "♗", "♕", "♔", "♗", "♘", "♖"]]
+  @State private var selected: (row: Int, col: Int)? = nil
   let lightSquare = Color(red: 238/255, green: 238/255, blue: 210/255)
   let darkSquare = Color(red: 118/255, green: 150/255, blue: 86/255)
+  let whitePieces = "♙♖♘♗♕♔"
+  let blackPieces = "♟♜♞♝♛♚"
+  let piece = board[row][col]
+  let isWhite = whitePieces.contains(piece) && !piece.isEmpty
+  let isBlack = blackPieces.contains(piece) && !piece.isEmpty
   var body: some View{
   VStack(spacing:0){ 
     ForEach(0..<8,id:\.self){row in
@@ -29,5 +35,11 @@ struct ContentView: View{
            }
          }
        }
-    }  
+    }
+  func isWhite(_ piece: String) -> Bool {
+    whitePieces.contains(piece) && !piece.isEmpty
   }
+  func isBlack(_ piece: String) -> Bool {
+    blackPieces.contains(piece) && !piece.isEmpty
+  }
+}
