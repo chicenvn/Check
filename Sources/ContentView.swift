@@ -46,7 +46,7 @@ struct ContentView: View{
       if let from = selected {
         if from.row == row && from.col == col {
           selected = nil
-        } else if ismyPiece {
+        } else if isMyPiece {
           selected = (row,col)
         } else {
           board[row][col] = board[from.row][from.col]
