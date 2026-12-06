@@ -10,4 +10,3 @@ VStack(spacing:0){
                           }
 }
 }
-}
