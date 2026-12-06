@@ -19,11 +19,12 @@ struct ContentView: View{
          ForEach(0..<8,id:\.self){col in
             ZStack{
               Rectangle()
-              .fill((row+col)%2==0 ? lightSquare : darkSquare)
-              .aspectRatio(1,contentMode:.fit)}
-              Text(board[row][col])
-              .font(.system(size:36))
-              .foregroundColor(.black)
+                 .fill((row+col)%2==0 ? lightSquare : darkSquare)
+                 .aspectRatio(1,contentMode:.fit)
+                 Text(board[row][col])
+                 .font(.system(size:36))
+                 .foregroundColor(.black)
+               }
              }
            }
          }
