@@ -2,7 +2,7 @@ name: Check!
 options:
   bundleIdPrefix: com.yourname
 targets:
-  CustomChess:
+  Check!:
     type: application
     platform: iOS
     deploymentTarget: "16.0"
