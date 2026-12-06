@@ -16,7 +16,7 @@ struct ContentView: View{
   VStack(spacing:0){ 
     ForEach(0..<8,id:\.self){row in
        HStack(spacing:0){
-         ForEach(0..<8,id:\.self){col 
+         ForEach(0..<8,id:\.self){col in
             ZStack{
               Rectangle()
               .fill((row+col)%2==0 ? lightSquare : darkSquare)
