@@ -56,7 +56,6 @@ struct ContentView: View{
         }
       } else if ismyPiece {
         selected = (row,col)
-      }
     }
   }
 }
