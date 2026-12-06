@@ -20,8 +20,8 @@ jobs:
       - name: Build Unsigned IPA
         run: |
           xcodebuild \
-            -project Check!.xcodeproj \
-            -scheme Check! \
+            -project Check.xcodeproj \
+            -scheme Check \
             -configuration Release \
             -sdk iphoneos \
             -derivedDataPath build \
@@ -35,5 +35,5 @@ jobs:
       - name: Upload IPA Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: Check!-IPA
-          path: Check!.ipa
+          name: Check-IPA
+          path: Check.ipa
