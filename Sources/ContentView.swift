@@ -42,7 +42,7 @@ struct ContentView: View{
   }
   func handleTap(_ row: Int,_ col: Int) {
       let tappedPiece = board[row][col]
-      let isMyPiece = isWhiteTurn ? isWhite(tappedpiece) : isBlack(tappedpiece)
+      let isMyPiece = isWhiteTurn ? isWhite(tappedPiece) : isBlack(tappedPiece)
       if let from = selected {
         if from.row == row && from.col == col {
           selected = nil
@@ -54,7 +54,7 @@ struct ContentView: View{
           selected = nil
           isWhiteTurn.toggle()
         }
-      } else if ismyPiece {
+      } else if isMyPiece {
         selected = (row,col)
     }
   }
