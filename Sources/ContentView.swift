@@ -25,8 +25,12 @@ struct ContentView: View{
               Rectangle()
                  .fill((row+col)%2==0 ? lightSquare : darkSquare)
                  .aspectRatio(1,contentMode:.fit)
-                 Text(board[row][col])
-                 .font(.system(size:36))
+
+                  if let sel = selected, sel.row == row && sel.col == col
+              
+              
+                  Text(board[row][col])
+                 .font(.system(size:86))
                  .foregroundColor(.black)
                }
              }
@@ -34,6 +38,9 @@ struct ContentView: View{
          }
        }
      }
+  .onTapGesture {
+    handleTap(row, col)
+  }  
   func isWhite(_ piece: String) -> Bool {
     whitePieces.contains(piece) && !piece.isEmpty
   }
