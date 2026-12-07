@@ -30,14 +30,14 @@ struct ContentView: View{
                  .font(.system(size:86))
                  .foregroundColor(.black)
                }
+               .onTapGesture {
+               handleTap(row, col)
              }
            }
          }
        }
      }
-  .onTapGesture {
-    handleTap(row, col)
-  }  
+   }  
   func isWhite(_ piece: String) -> Bool {
     whitePieces.contains(piece) && !piece.isEmpty
   }
