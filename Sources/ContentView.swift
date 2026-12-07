@@ -25,10 +25,7 @@ struct ContentView: View{
               Rectangle()
                  .fill((row+col)%2==0 ? lightSquare : darkSquare)
                  .aspectRatio(1,contentMode:.fit)
-
                   if let sel = selected, sel.row == row && sel.col == col
-              
-              
                   Text(board[row][col])
                  .font(.system(size:86))
                  .foregroundColor(.black)
